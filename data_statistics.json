@@ -1,0 +1,72 @@
+{
+  "dataset": "Industrial_and_Scientific",
+  "item_count_in_index": 3686,
+  "item_count_in_item_json": 3686,
+  "sid_count": 3670,
+  "sid_collision_count": 15,
+  "splits": {
+    "train": {
+      "file": "data/Amazon/train/Industrial_and_Scientific_5_2016-10-2018-11.csv",
+      "rows": 36259,
+      "columns": [
+        "user_id",
+        "history_item_title",
+        "item_title",
+        "history_item_id",
+        "item_id",
+        "history_item_sid",
+        "item_sid"
+      ],
+      "missing_columns": [],
+      "user_count": 7034,
+      "target_item_count": 3636,
+      "missing_target_sid_rows": 0,
+      "missing_target_item_rows": 0,
+      "missing_history_sid_count": 0,
+      "missing_history_item_count": 0,
+      "target_in_history_count": 3279
+    },
+    "valid": {
+      "file": "data/Amazon/valid/Industrial_and_Scientific_5_2016-10-2018-11.csv",
+      "rows": 4532,
+      "columns": [
+        "user_id",
+        "history_item_title",
+        "item_title",
+        "history_item_id",
+        "item_id",
+        "history_item_sid",
+        "item_sid"
+      ],
+      "missing_columns": [],
+      "user_count": 2011,
+      "target_item_count": 1848,
+      "missing_target_sid_rows": 0,
+      "missing_target_item_rows": 0,
+      "missing_history_sid_count": 0,
+      "missing_history_item_count": 0,
+      "target_in_history_count": 236
+    },
+    "test": {
+      "file": "data/Amazon/test/Industrial_and_Scientific_5_2016-10-2018-11.csv",
+      "rows": 4533,
+      "columns": [
+        "user_id",
+        "history_item_title",
+        "item_title",
+        "history_item_id",
+        "item_id",
+        "history_item_sid",
+        "item_sid"
+      ],
+      "missing_columns": [],
+      "user_count": 1987,
+      "target_item_count": 1745,
+      "missing_target_sid_rows": 0,
+      "missing_target_item_rows": 0,
+      "missing_history_sid_count": 0,
+      "missing_history_item_count": 0,
+      "target_in_history_count": 128
+    }
+  }
+}
